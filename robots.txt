@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /ne/account
+
+Sitemap: https://devashmit.github.io/sitemap.xml
