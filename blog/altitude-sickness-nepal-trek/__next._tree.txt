@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/32tp7wd4dxdcx.css","style"]
-:HL["/_next/static/chunks/0jng1ysiqbk15.css","style"]
+:HL["/_next/static/chunks/0s3-_ean74m54.css","style"]
 :HL["/_next/static/chunks/3jdcbtmw3epfm.css","style"]
 :HL["/_next/static/media/plus_jakarta_sans_latin_wght_italic-s.p.3ay2isny9j-bi.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/plus_jakarta_sans_latin_wght_normal-s.p.1nsast9qgxif8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"altitude-sickness-nepal-trek","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"blog","h":131136,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":131120,"c":"$Q2"}]]
-0:{"b":"OCgu2V3fM6CtkcAZZuhIa","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"pJpz6nHv1l5jwH3vR_GJA","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
